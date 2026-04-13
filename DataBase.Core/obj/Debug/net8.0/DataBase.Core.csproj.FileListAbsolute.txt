@@ -1,0 +1,14 @@
+C:\Users\МАКС\Desktop\Сайт\DataBase.Core\bin\Debug\net8.0\DataBase.Core.deps.json
+C:\Users\МАКС\Desktop\Сайт\DataBase.Core\bin\Debug\net8.0\DataBase.Core.runtimeconfig.json
+C:\Users\МАКС\Desktop\Сайт\DataBase.Core\bin\Debug\net8.0\DataBase.Core.dll
+C:\Users\МАКС\Desktop\Сайт\DataBase.Core\bin\Debug\net8.0\DataBase.Core.pdb
+C:\Users\МАКС\Desktop\Сайт\DataBase.Core\obj\Debug\net8.0\DataBase.Core.csproj.AssemblyReference.cache
+C:\Users\МАКС\Desktop\Сайт\DataBase.Core\obj\Debug\net8.0\DataBase.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\МАКС\Desktop\Сайт\DataBase.Core\obj\Debug\net8.0\DataBase.Core.AssemblyInfoInputs.cache
+C:\Users\МАКС\Desktop\Сайт\DataBase.Core\obj\Debug\net8.0\DataBase.Core.AssemblyInfo.cs
+C:\Users\МАКС\Desktop\Сайт\DataBase.Core\obj\Debug\net8.0\DataBase.Core.csproj.CoreCompileInputs.cache
+C:\Users\МАКС\Desktop\Сайт\DataBase.Core\obj\Debug\net8.0\DataBase.Core.dll
+C:\Users\МАКС\Desktop\Сайт\DataBase.Core\obj\Debug\net8.0\refint\DataBase.Core.dll
+C:\Users\МАКС\Desktop\Сайт\DataBase.Core\obj\Debug\net8.0\DataBase.Core.pdb
+C:\Users\МАКС\Desktop\Сайт\DataBase.Core\obj\Debug\net8.0\DataBase.Core.genruntimeconfig.cache
+C:\Users\МАКС\Desktop\Сайт\DataBase.Core\obj\Debug\net8.0\ref\DataBase.Core.dll

@@ -1,0 +1,102 @@
+﻿@page
+@model WebApplication1.Pages.RatingModel
+@{
+    ViewData["Title"] = "Рейтинг по специальностям";
+}
+
+<style>
+    .specialty-card {
+        border: none;
+        box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        transition: transform 0.2s;
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+    }
+
+        .specialty-card:hover {
+            transform: translateY(-5px);
+        }
+
+    .card-header {
+        background: linear-gradient(135deg, #0d6efd 0%, #0b5ed7 100%);
+        color: white;
+        padding: 1.25rem;
+    }
+
+    .card-body {
+        padding: 1.5rem;
+        flex-grow: 1;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+    }
+
+    .badge-info {
+        background-color: #17a2b8;
+        font-weight: 600;
+    }
+
+    .badge-success {
+        background-color: #28a745;
+        font-weight: 600;
+    }
+
+    .btn-outline-primary {
+        border-color: #0d6efd;
+        color: #0d6efd;
+    }
+
+        .btn-outline-primary:hover {
+            background-color: #0d6efd;
+            color: white;
+        }
+
+    .card-footer {
+        padding: 1rem;
+        border-top: 1px solid #dee2e6;
+        background-color: #f8f9fa;
+    }
+</style>
+
+<div class="container mt-4">
+    <div class="row justify-content-center">
+        <div class="col-lg-12">
+            <div class="card shadow mb-4">
+                <div class="card-header bg-primary text-white">
+                    <h2 class="mb-0">📊 Рейтинг по специальностям</h2>
+                    <p class="mb-0 mt-2">Выберите специальность, чтобы просмотреть конкурс и рейтинг абитуриентов.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="row g-4">
+        @foreach (var spec in Model.Specialties)
+        {
+            <div class="col-md-4">
+                <div class="card specialty-card">
+                    <div class="card-header">
+                        <h5 class="mb-0">@spec.Code</h5>
+                    </div>
+                    <div class="card-body">
+                        <h6 class="card-title">@spec.Name</h6>
+                        <div class="d-flex align-items-center mb-3">
+                            <span class="badge badge-info me-2">
+                                <i class="bi bi-file-earmark-text me-1"></i> @spec.ApplicationCount заявок
+                            </span>
+                            <span class="badge badge-success">
+                                <i class="bi bi-star-fill me-1"></i> Макс: @spec.MaxScore.ToString("F2")
+                            </span>
+                        </div>
+                    </div>
+                    <div class="card-footer">
+                        <a asp-page="/SpecialtyRanking" asp-route-id="@spec.Id" class="btn btn-outline-primary w-100">
+                            <i class="bi bi-graph-up me-2"></i> Посмотреть рейтинг
+                        </a>
+                    </div>
+                </div>
+            </div>
+        }
+    </div>
+</div>

@@ -1,0 +1,93 @@
+﻿@page
+@model WebApplication1.Pages.StaffEditModel
+@{
+    ViewData["Title"] = "Редактирование абитуриента";
+}
+
+<div class="container mt-4">
+    <div class="row justify-content-center">
+        <div class="col-lg-8">
+            <div class="card shadow">
+                <div class="card-header bg-warning text-dark">
+                    <h3 class="mb-0">Редактирование данных абитуриента</h3>
+                </div>
+                <div class="card-body">
+                    <form method="post">
+                        <!-- Скрытое поле ID -->
+                        <input type="hidden" asp-for="Applicant.Id" />
+
+                        <!-- ФИО -->
+                        <div class="mb-3">
+                            <label class="form-label">ФИО *</label>
+                            <input type="text" class="form-control" asp-for="Applicant.FullName" required />
+                        </div>
+
+                        <!-- Паспорт -->
+                        <div class="row mb-3">
+                            <div class="col-md-4">
+                                <label class="form-label">Серия паспорта *</label>
+                                <input type="text" class="form-control" asp-for="Applicant.PassportSeries" maxlength="4" required />
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label">Номер паспорта *</label>
+                                <input type="text" class="form-control" asp-for="Applicant.PassportNumber" maxlength="6" required />
+                            </div>
+                        </div>
+
+                        <!-- Уровень образования -->
+                        <div class="mb-3">
+                            <label class="form-label">Уровень образования</label>
+                            <select class="form-select" asp-for="Applicant.EducationLevel">
+                                <option value="9">9 классов</option>
+                                <option value="11">11 классов</option>
+                            </select>
+                        </div>
+
+                        <!-- Оценки -->
+                        <h5 class="mt-4">Оценки из аттестата</h5>
+                        <div class="row mb-3">
+                            <div class="col-md-2">
+                                <label class="form-label">Математика</label>
+                                <input type="number" class="form-control" asp-for="Applicant.Grade1" min="2" max="5" required />
+                            </div>
+                            <div class="col-md-2">
+                                <label class="form-label">Русский</label>
+                                <input type="number" class="form-control" asp-for="Applicant.Grade2" min="2" max="5" required />
+                            </div>
+                            <div class="col-md-2">
+                                <label class="form-label">Физика</label>
+                                <input type="number" class="form-control" asp-for="Applicant.Grade3" min="2" max="5" required />
+                            </div>
+                            <div class="col-md-2">
+                                <label class="form-label">Информатика</label>
+                                <input type="number" class="form-control" asp-for="Applicant.Grade4" min="2" max="5" required />
+                            </div>
+                            <div class="col-md-2">
+                                <label class="form-label">Язык</label>
+                                <input type="number" class="form-control" asp-for="Applicant.Grade5" min="2" max="5" required />
+                            </div>
+                        </div>
+
+                        <!-- Специальность -->
+                        <div class="mb-3">
+                            <label class="form-label">Специальность *</label>
+                            <select class="form-select" asp-for="CurrentSpecialtyId" required>
+                                <option value="">-- Выберите --</option>
+                                @foreach (var spec in Model.Specialties)
+                                {
+                                    <option value="@spec.Id">@spec.Code — @spec.Name</option>
+                                }
+                            </select>
+                        </div>
+
+                        <!-- Кнопки -->
+                        <div class="d-flex justify-content-between">
+                            <a asp-page="/StaffApplications" class="btn btn-secondary">Отмена</a>
+                            <button type="submit" class="btn btn-success">Сохранить изменения</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

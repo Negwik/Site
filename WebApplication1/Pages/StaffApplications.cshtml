@@ -1,0 +1,141 @@
+﻿@page
+@model WebApplication1.Pages.StaffApplicationsModel
+@{
+    ViewData["Title"] = "Заявки абитуриентов";
+}
+
+<div class="container mt-4">
+    <h2 class="mb-4">Просмотр заявок (Сотрудник / Администратор)</h2>
+
+    <!-- Фильтры -->
+    <div class="card mb-4">
+        <div class="card-body">
+            <form method="get">
+                <div class="row g-2">
+                    <div class="col-md-3">
+                        <input type="text" class="form-control" placeholder="Поиск по ФИО" asp-for="SearchQuery" />
+                    </div>
+                    <div class="col-md-3">
+                        <select class="form-select" asp-for="SpecialtyFilter">
+                            <option value="">Все специальности</option>
+                            @foreach (var s in Model.Specialties)
+                            {
+                                <option value="@s.Id">@s.Code — @s.Name</option>
+                            }
+                        </select>
+                    </div>
+                    <div class="col-md-2">
+                        <select class="form-select" asp-for="SortBy">
+                            <option value="AvgScore">Ср. балл (↓)</option>
+                            <option value="avg_asc">Ср. балл (↑)</option>
+                            <option value="specialty">По специальности</option>
+                        </select>
+                    </div>
+                    <div class="col-md-2">
+                        <button type="submit" class="btn btn-primary">Применить</button>
+                    </div>
+                </div>
+            </form>
+
+            <!-- Экспорт -->
+            <div class="mt-3">
+                <form method="post" style="display:inline;" asp-page-handler="Export">
+                    <input type="hidden" name="format" value="excel" />
+                    <button type="submit" class="btn btn-success btn-sm">Экспорт в Excel</button>
+                </form>
+                <form method="post" style="display:inline;" class="ms-2" asp-page-handler="Export">
+                    <input type="hidden" name="format" value="word" />
+                    <button type="submit" class="btn btn-info btn-sm">Экспорт в Word</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Список заявок -->
+    @if (Model.Applications.Any())
+    {
+        <div class="table-responsive">
+            <table class="table table-striped table-hover align-middle">
+                <thead class="table-light">
+                    <tr>
+                        <th>Место</th>
+                        <th>ФИО</th>
+                        <th>Паспорт</th>
+                        <th>Ср. балл</th>
+                        <th>Специальность</th>
+                        <th>Дата подачи</th>
+                        <th>Документы</th>
+                        <th>Действия</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @{
+                        var rank = 0;
+                    }
+                    @foreach (var app in Model.Applications)
+                    {
+                        rank++;
+                        <tr>
+                            <td><strong>@rank</strong></td>
+                            <td>@app.FullName</td>
+                            <td>@app.PassportSeries @app.PassportNumber</td>
+                            <td class="text-success fw-bold">@app.AvgScore.ToString("F2")</td>
+                            <td>@app.SpecialtyCode — @app.SpecialtyName</td>
+                            <td>@app.SubmittedAt.ToString("dd.MM.yyyy HH:mm")</td>
+                            <td>
+                                @if (!string.IsNullOrEmpty(app.Photo))
+                                {
+                                    <a href="@app.Photo" target="_blank" class="d-block text-decoration-none">📷 Фото</a>
+                                }
+                                @if (!string.IsNullOrEmpty(app.PassportScan))
+                                {
+                                    <a href="@app.PassportScan" target="_blank" class="d-block text-decoration-none">🛂 Паспорт</a>
+                                }
+                                @if (!string.IsNullOrEmpty(app.AttestatScan))
+                                {
+                                    <a href="@app.AttestatScan" target="_blank" class="d-block text-decoration-none">📜 Аттестат</a>
+                                }
+                                @if (string.IsNullOrEmpty(app.Photo) && string.IsNullOrEmpty(app.PassportScan) && string.IsNullOrEmpty(app.AttestatScan))
+                                {
+                                    <span class="text-muted">—</span>
+                                }
+                            </td>
+                            <td>
+                                @if (app.IsEnrolled)
+                                {
+                                    <span class="badge bg-success">Зачислен</span>
+                                }
+                                else
+                                {
+                                    <div class="btn-group-vertical" role="group">
+                                        <!-- Кнопка "Аннулировать" -->
+                                        <form method="post" style="display:inline;"
+                                              asp-page-handler="AnnulApplication"
+                                              asp-route-applicantId="@app.ApplicantId"
+                                              onsubmit="return confirm('❗ Аннулировать заявку и удалить пользователя из системы? Действие необратимо!');">
+                                            <button type="submit" class="btn btn-outline-danger btn-sm w-100">
+                                                <i class="bi bi-x-circle me-1"></i> Аннулировать
+                                            </button>
+                                        </form>
+
+                                        <!-- Кнопка "Редактировать" -->
+                                        <a asp-page="/StaffEdit" asp-route-id="@app.ApplicantId"
+                                           class="btn btn-outline-primary btn-sm w-100 mt-1">
+                                            <i class="bi bi-pencil me-1"></i> Редактировать
+                                        </a>
+                                    </div>
+                                }
+                            </td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+    }
+    else
+    {
+        <div class="alert alert-info">
+            <i class="bi bi-info-circle me-2"></i>Нет заявок.
+        </div>
+    }
+</div>

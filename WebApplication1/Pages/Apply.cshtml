@@ -1,0 +1,324 @@
+﻿@page
+@model WebApplication1.Pages.ApplyModel
+@{
+    ViewData["Title"] = "Подача заявления";
+}
+
+<div class="container mt-4">
+    <div class="row justify-content-center">
+        <div class="col-lg-10">
+            <div class="card shadow">
+                <div class="card-header bg-primary text-white">
+                    <h3 class="mb-0">Подача заявления на поступление</h3>
+                </div>
+
+                <div class="card-body">
+                    @if (Model.ShowSuccessMessage)
+                    {
+                        <div class="alert alert-success">
+                            <h4 class="alert-heading">Заявление успешно подано!</h4>
+                            <p><strong>Ваш логин:</strong> @Model.GeneratedLogin</p>
+                            <p><strong>Ваш пароль:</strong> @Model.GeneratedPassword</p>
+                            <hr>
+                            <p class="mb-0 text-danger">
+                                <strong>Скопируйте данные! На почту @Model.Email отправлено письмо с вашим логином и паролем.</strong>
+                            </p>
+                            <div class="mt-3">
+                                <a asp-page="/Login" class="btn btn-success">Войти в систему</a>
+                                <a asp-page="/Index" class="btn btn-outline-primary ms-2">На главную</a>
+                            </div>
+                        </div>
+                    }
+                    else
+                    {
+                        <form method="post" enctype="multipart/form-data" id="applicationForm">
+                            <!-- Раздел 1: Паспортные данные -->
+                            <div class="mb-4">
+                                <h4 class="border-bottom pb-2">1. Контактные данные</h4>
+                                <div class="row">
+                                    <div class="col-md-4 mb-3">
+                                        <label class="form-label">Фамилия *</label>
+                                        <input type="text" class="form-control" asp-for="LastName" required>
+                                        <div class="invalid-feedback" id="lastNameError"></div>
+                                    </div>
+                                    <div class="col-md-4 mb-3">
+                                        <label class="form-label">Имя *</label>
+                                        <input type="text" class="form-control" asp-for="FirstName" required>
+                                        <div class="invalid-feedback" id="firstNameError"></div>
+                                    </div>
+                                    <div class="col-md-4 mb-3">
+                                        <label class="form-label">Отчество</label>
+                                        <input type="text" class="form-control" asp-for="MiddleName">
+                                        <div class="invalid-feedback" id="middleNameError"></div>
+                                    </div>
+                                    <div class="col-md-6 mb-3">
+                                        <label class="form-label">Email *</label>
+                                        <input type="email" class="form-control" asp-for="Email" required>
+                                        <div class="invalid-feedback" id="emailError"></div>
+                                        <small class="text-muted">На этот email придут логин и пароль</small>
+                                    </div>
+                                </div><div class="row">
+                                    <div class="col-md-3 mb-3">
+                                        <label class="form-label">Серия паспорта *</label>
+                                        <input type="text" class="form-control" asp-for="PassportSeries" maxlength="4" required>
+                                        <div class="invalid-feedback" id="passportSeriesError"></div>
+                                    </div>
+                                    <div class="col-md-3 mb-3">
+                                        <label class="form-label">Номер паспорта *</label>
+                                        <input type="text" class="form-control" asp-for="PassportNumber" maxlength="6" required>
+                                        <div class="invalid-feedback" id="passportNumberError"></div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Раздел 2: Образование -->
+                            <div class="mb-4">
+                                <h4 class="border-bottom pb-2">2. Образование и оценки</h4>
+                                <div class="mb-3">
+                                    <label class="form-label">Уровень образования *</label>
+                                    <select class="form-select" asp-for="EducationLevel" required>
+                                        <option value="9">9 классов</option>
+                                        <option value="11" selected>11 классов</option>
+                                    </select>
+                                </div>
+
+                                <h5 class="mt-4">Оценки из аттестата (от 2 до 5)</h5>
+                                <div class="table-responsive">
+                                    <table class="table table-bordered">
+                                        <thead class="table-light">
+                                            <tr><th>Предмет</th><th>Оценка</th></tr>
+                                        </thead>
+                                        <tbody>
+                                            <tr><td>Математика</td><td><input type="number" class="form-control" asp-for="Grade1" min="2" max="5" required></td></tr>
+                                            <tr><td>Русский язык</td><td><input type="number" class="form-control" asp-for="Grade2" min="2" max="5" required></td></tr>
+                                            <tr><td>Физика</td><td><input type="number" class="form-control" asp-for="Grade3" min="2" max="5" required></td></tr>
+                                            <tr><td>Информатика</td><td><input type="number" class="form-control" asp-for="Grade4" min="2" max="5" required></td></tr>
+                                            <tr><td>Иностранный язык</td><td><input type="number" class="form-control" asp-for="Grade5" min="2" max="5" required></td></tr>
+                                            <tr class="table-info">
+                                                <td><strong>Средний балл</strong></td>
+                                                <td><input type="text" class="form-control" id="averageScore" value="5.00" readonly></td>
+                                            </tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+<!-- Раздел 3: Специальность -->
+                            <div class="mb-4">
+                                <h4 class="border-bottom pb-2">3. Выбор специальности</h4>
+                                <div class="mb-3">
+                                    <label class="form-label">Специальность *</label>
+                                    <select class="form-select" asp-for="SpecialtyId" required>
+                                        <option value="">-- Выберите --</option>
+                                        @foreach (var s in Model.Specialties)
+                                        {
+                                            <option value="@s.Id">@s.Code — @s.Name</option>
+                                        }
+                                    </select>
+                                    <div class="invalid-feedback" id="specialtyError"></div>
+                                </div>
+                            </div>
+
+                            <!-- Раздел 4: Документы -->
+                            <div class="mb-4">
+                                <h4 class="border-bottom pb-2">4. Документы</h4>
+                                <div class="row">
+                                    <div class="col-md-4">
+                                        <div class="mb-3">
+                                            <label class="form-label">Скан паспорта</label>
+                                            <input type="file" class="form-control" asp-for="PassportScanFile" accept=".jpg,.jpeg,.png,.pdf">
+                                        </div>
+                                    </div>
+                                    <div class="col-md-4">
+                                        <div class="mb-3">
+                                            <label class="form-label">Скан аттестата</label>
+                                            <input type="file" class="form-control" asp-for="AttestatScanFile" accept=".jpg,.jpeg,.png,.pdf">
+                                        </div>
+                                    </div>
+                                    <div class="col-md-4">
+                                        <div class="mb-3">
+                                            <label class="form-label">Фото 3x4</label>
+                                            <input type="file" class="form-control" asp-for="PhotoFile" accept=".jpg,.jpeg,.png">
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            @if (!string.IsNullOrEmpty(Model.ErrorMessage))
+                            {
+                                <div class="alert alert-danger">@Model.ErrorMessage</div>
+                            }
+
+                            <div class="d-grid gap-2 d-md-flex justify-content-md-end">
+                                <a asp-page="/Index" class="btn btn-secondary me-md-2">Отмена</a>
+                                <button type="submit" class="btn btn-primary">Подать заявление</button>
+                            </div>
+                        </form>
+                    }
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <script>
+        // Проверка, что строка начинается с заглавной буквы
+        function startsWithCapital(str) {
+            if (!str || str.trim().length === 0) return false;
+            const firstChar = str.trim()[0];
+            return firstChar === firstChar.toUpperCase() && firstChar !== firstChar.toLowerCase();
+        }// Функция для очистки всех ошибок
+        function clearErrors() {
+            ['LastName', 'FirstName', 'MiddleName', 'Email', 'PassportSeries', 'PassportNumber', 'SpecialtyId'].forEach(id => {
+                const errorDiv = document.getElementById(id + 'Error');
+                const input = document.getElementById(id);
+                if (errorDiv) {
+                    errorDiv.textContent = '';
+                    errorDiv.style.display = 'none';
+                }
+                if (input) {
+                    input.classList.remove('is-invalid');
+                }
+            });
+        }
+
+        // Функция для отображения ошибки
+        function showError(fieldId, message) {
+            const errorDiv = document.getElementById(fieldId + 'Error');
+            const input = document.getElementById(fieldId);
+            if (errorDiv) {
+                errorDiv.textContent = message;
+                errorDiv.style.display = 'block';
+            }
+            if (input) {
+                input.classList.add('is-invalid');
+            }
+        }
+
+        // Валидация при отправке формы
+        document.getElementById('applicationForm').addEventListener('submit', function(e) {
+            clearErrors();
+
+            let hasError = false;
+
+            // ФИО
+            const lastName = document.getElementById('LastName').value.trim();
+            const firstName = document.getElementById('FirstName').value.trim();
+            const middleName = document.getElementById('MiddleName').value.trim();
+
+            if (!startsWithCapital(lastName)) {
+                showError('LastName', 'Фамилия должна начинаться с заглавной буквы.');
+                hasError = true;
+            }
+            if (!startsWithCapital(firstName)) {
+                showError('FirstName', 'Имя должно начинаться с заглавной буквы.');
+                hasError = true;
+            }
+            if (middleName && !startsWithCapital(middleName)) {
+                showError('MiddleName', 'Отчество должно начинаться с заглавной буквы.');
+                hasError = true;
+            }
+
+            // Email
+            const email = document.getElementById('Email').value.trim();
+            if (!email) {
+                showError('Email', 'Электронная почта обязательна.');
+                hasError = true;
+            }
+
+            // Паспорт
+            const passportSeries = document.getElementById('PassportSeries').value.trim();
+            const passportNumber = document.getElementById('PassportNumber').value.trim();
+
+            if (!passportSeries) {
+                showError('PassportSeries', 'Серия паспорта обязательна.');
+                hasError = true;
+            }
+            if (!passportNumber) {
+                showError('PassportNumber', 'Номер паспорта обязателен.');
+                hasError = true;
+            }
+
+            // Специальность
+            const specialtyId = document.getElementById('SpecialtyId').value;
+            if (!specialtyId) {
+                showError('SpecialtyId', 'Выберите специальность.');
+                hasError = true;
+            }
+
+            if (hasError) {
+                e.preventDefault();
+                return false;
+            }
+        });
+
+        // Валидация в реальном времени (blur)
+        ['LastName', 'FirstName', 'MiddleName', 'Email', 'PassportSeries', 'PassportNumber', 'SpecialtyId'].forEach(id => {
+            const element = document.getElementById(id);
+            if (element) {
+                element.addEventListener('blur', function() {
+                    const value = this.value.trim();
+                    let message = '';switch (id) {
+                        case 'LastName':
+                        case 'FirstName':
+                        case 'MiddleName':
+                            if (value && !startsWithCapital(value)) {
+                                message = 
+                                    id === 'LastName' ? 'Фамилия должна начинаться с заглавной буквы.' :
+                                    id === 'FirstName' ? 'Имя должно начинаться с заглавной буквы.' :
+                                    'Отчество должно начинаться с заглавной буквы.';
+                            }
+                            break;
+                        case 'Email':
+                            if (!value) {
+                                message = 'Электронная почта обязательна.';
+                            }
+                            break;
+                        case 'PassportSeries':
+                            if (!value) {
+                                message = 'Серия паспорта обязательна.';
+                            }
+                            break;
+                        case 'PassportNumber':
+                            if (!value) {
+                                message = 'Номер паспорта обязателен.';
+                            }
+                            break;
+                        case 'SpecialtyId':
+                            if (!value) {
+                                message = 'Выберите специальность.';
+                            }
+                            break;
+                    }
+
+                    if (message) {
+                        showError(id, message);
+                    } else {
+                        const errorDiv = document.getElementById(id + 'Error');
+                        if (errorDiv) {
+                            errorDiv.textContent = '';
+                            errorDiv.style.display = 'none';
+                        }
+                        this.classList.remove('is-invalid');
+                    }
+                });
+            }
+        });
+
+        // Функция расчета среднего балла
+        function calculateAverage() {
+            const grades = document.querySelectorAll('[id^=Grade]');
+            let sum = 0, count = 0;
+            grades.forEach(input => {
+                const v = parseInt(input.value);
+                if (v >= 2 && v <= 5) { sum += v; count++; }
+            });
+            document.getElementById('averageScore').value = count ? (sum / count).toFixed(2) : '0.00';
+        }
+
+        document.querySelectorAll('input[id^=Grade]').forEach(el => {
+            el.addEventListener('input', calculateAverage);
+        });
+        calculateAverage();
+    </script>
+}

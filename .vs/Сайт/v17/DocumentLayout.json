@@ -1,0 +1,293 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\\u041C\u0410\u041A\u0421\\Desktop\\\u0421\u0430\u0439\u0442\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6CD4DAD2-21E7-4087-91A8-6CC970F36101}|WebApplication1\\WebApplication1.csproj|c:\\users\\\u043C\u0430\u043A\u0441\\desktop\\\u0441\u0430\u0439\u0442\\webapplication1\\pages\\myranking.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6CD4DAD2-21E7-4087-91A8-6CC970F36101}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\pages\\myranking.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CD4DAD2-21E7-4087-91A8-6CC970F36101}|WebApplication1\\WebApplication1.csproj|c:\\users\\\u043C\u0430\u043A\u0441\\desktop\\\u0441\u0430\u0439\u0442\\webapplication1\\pages\\myranking.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6CD4DAD2-21E7-4087-91A8-6CC970F36101}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\pages\\myranking.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CD4DAD2-21E7-4087-91A8-6CC970F36101}|WebApplication1\\WebApplication1.csproj|c:\\users\\\u043C\u0430\u043A\u0441\\desktop\\\u0441\u0430\u0439\u0442\\webapplication1\\pages\\adminusers.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6CD4DAD2-21E7-4087-91A8-6CC970F36101}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\pages\\adminusers.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CD4DAD2-21E7-4087-91A8-6CC970F36101}|WebApplication1\\WebApplication1.csproj|c:\\users\\\u043C\u0430\u043A\u0441\\desktop\\\u0441\u0430\u0439\u0442\\webapplication1\\pages\\adminusers.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6CD4DAD2-21E7-4087-91A8-6CC970F36101}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\pages\\adminusers.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CD4DAD2-21E7-4087-91A8-6CC970F36101}|WebApplication1\\WebApplication1.csproj|c:\\users\\\u043C\u0430\u043A\u0441\\desktop\\\u0441\u0430\u0439\u0442\\webapplication1\\pages\\login.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6CD4DAD2-21E7-4087-91A8-6CC970F36101}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\pages\\login.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CD4DAD2-21E7-4087-91A8-6CC970F36101}|WebApplication1\\WebApplication1.csproj|c:\\users\\\u043C\u0430\u043A\u0441\\desktop\\\u0441\u0430\u0439\u0442\\webapplication1\\pages\\apply.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6CD4DAD2-21E7-4087-91A8-6CC970F36101}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\pages\\apply.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CD4DAD2-21E7-4087-91A8-6CC970F36101}|WebApplication1\\WebApplication1.csproj|c:\\users\\\u043C\u0430\u043A\u0441\\desktop\\\u0441\u0430\u0439\u0442\\webapplication1\\pages\\apply.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6CD4DAD2-21E7-4087-91A8-6CC970F36101}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\pages\\apply.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CD4DAD2-21E7-4087-91A8-6CC970F36101}|WebApplication1\\WebApplication1.csproj|c:\\users\\\u043C\u0430\u043A\u0441\\desktop\\\u0441\u0430\u0439\u0442\\webapplication1\\pages\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6CD4DAD2-21E7-4087-91A8-6CC970F36101}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\pages\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CD4DAD2-21E7-4087-91A8-6CC970F36101}|WebApplication1\\WebApplication1.csproj|c:\\users\\\u043C\u0430\u043A\u0441\\desktop\\\u0441\u0430\u0439\u0442\\webapplication1\\pages\\rating.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6CD4DAD2-21E7-4087-91A8-6CC970F36101}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\pages\\rating.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CD4DAD2-21E7-4087-91A8-6CC970F36101}|WebApplication1\\WebApplication1.csproj|c:\\users\\\u043C\u0430\u043A\u0441\\desktop\\\u0441\u0430\u0439\u0442\\webapplication1\\pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6CD4DAD2-21E7-4087-91A8-6CC970F36101}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CD4DAD2-21E7-4087-91A8-6CC970F36101}|WebApplication1\\WebApplication1.csproj|c:\\users\\\u043C\u0430\u043A\u0441\\desktop\\\u0441\u0430\u0439\u0442\\webapplication1\\pages\\specialtyranking.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6CD4DAD2-21E7-4087-91A8-6CC970F36101}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\pages\\specialtyranking.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CD4DAD2-21E7-4087-91A8-6CC970F36101}|WebApplication1\\WebApplication1.csproj|c:\\users\\\u043C\u0430\u043A\u0441\\desktop\\\u0441\u0430\u0439\u0442\\webapplication1\\pages\\specialtyranking.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6CD4DAD2-21E7-4087-91A8-6CC970F36101}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\pages\\specialtyranking.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CD4DAD2-21E7-4087-91A8-6CC970F36101}|WebApplication1\\WebApplication1.csproj|c:\\users\\\u043C\u0430\u043A\u0441\\desktop\\\u0441\u0430\u0439\u0442\\webapplication1\\pages\\rating.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6CD4DAD2-21E7-4087-91A8-6CC970F36101}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\pages\\rating.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CD4DAD2-21E7-4087-91A8-6CC970F36101}|WebApplication1\\WebApplication1.csproj|c:\\users\\\u043C\u0430\u043A\u0441\\desktop\\\u0441\u0430\u0439\u0442\\webapplication1\\pages\\staffapplications.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6CD4DAD2-21E7-4087-91A8-6CC970F36101}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\pages\\staffapplications.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CD4DAD2-21E7-4087-91A8-6CC970F36101}|WebApplication1\\WebApplication1.csproj|c:\\users\\\u043C\u0430\u043A\u0441\\desktop\\\u0441\u0430\u0439\u0442\\webapplication1\\pages\\logout.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6CD4DAD2-21E7-4087-91A8-6CC970F36101}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\pages\\logout.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CD4DAD2-21E7-4087-91A8-6CC970F36101}|WebApplication1\\WebApplication1.csproj|c:\\users\\\u043C\u0430\u043A\u0441\\desktop\\\u0441\u0430\u0439\u0442\\webapplication1\\pages\\logout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6CD4DAD2-21E7-4087-91A8-6CC970F36101}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\pages\\logout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CD4DAD2-21E7-4087-91A8-6CC970F36101}|WebApplication1\\WebApplication1.csproj|c:\\users\\\u043C\u0430\u043A\u0441\\desktop\\\u0441\u0430\u0439\u0442\\webapplication1\\pages\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6CD4DAD2-21E7-4087-91A8-6CC970F36101}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\pages\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 219,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AdminUsers.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\\u041C\u0410\u041A\u0421\\Desktop\\\u0421\u0430\u0439\u0442\\WebApplication1\\Pages\\AdminUsers.cshtml.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Pages\\AdminUsers.cshtml.cs",
+              "ToolTip": "C:\\Users\\\u041C\u0410\u041A\u0421\\Desktop\\\u0421\u0430\u0439\u0442\\WebApplication1\\Pages\\AdminUsers.cshtml.cs",
+              "RelativeToolTip": "WebApplication1\\Pages\\AdminUsers.cshtml.cs",
+              "ViewState": "AgIAADwAAAAAAAAAAAAiwOQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T08:23:44.192Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Apply.cshtml",
+              "DocumentMoniker": "C:\\Users\\\u041C\u0410\u041A\u0421\\Desktop\\\u0421\u0430\u0439\u0442\\WebApplication1\\Pages\\Apply.cshtml",
+              "RelativeDocumentMoniker": "WebApplication1\\Pages\\Apply.cshtml",
+              "ToolTip": "C:\\Users\\\u041C\u0410\u041A\u0421\\Desktop\\\u0421\u0430\u0439\u0442\\WebApplication1\\Pages\\Apply.cshtml",
+              "RelativeToolTip": "WebApplication1\\Pages\\Apply.cshtml",
+              "ViewState": "AgIAACkBAAAAAAAAAAAQwEMBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-10T20:31:41.364Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\\u041C\u0410\u041A\u0421\\Desktop\\\u0421\u0430\u0439\u0442\\WebApplication1\\Pages\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "WebApplication1\\Pages\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\\u041C\u0410\u041A\u0421\\Desktop\\\u0421\u0430\u0439\u0442\\WebApplication1\\Pages\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "WebApplication1\\Pages\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAEwAAAAAAAAAAADwv2UAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-10T19:08:37.584Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "SpecialtyRanking.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\\u041C\u0410\u041A\u0421\\Desktop\\\u0421\u0430\u0439\u0442\\WebApplication1\\Pages\\SpecialtyRanking.cshtml.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Pages\\SpecialtyRanking.cshtml.cs",
+              "ToolTip": "C:\\Users\\\u041C\u0410\u041A\u0421\\Desktop\\\u0421\u0430\u0439\u0442\\WebApplication1\\Pages\\SpecialtyRanking.cshtml.cs",
+              "RelativeToolTip": "WebApplication1\\Pages\\SpecialtyRanking.cshtml.cs",
+              "ViewState": "AgIAAA0BAAAAAAAAAADwvyYBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T19:05:32.302Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "SpecialtyRanking.cshtml",
+              "DocumentMoniker": "C:\\Users\\\u041C\u0410\u041A\u0421\\Desktop\\\u0421\u0430\u0439\u0442\\WebApplication1\\Pages\\SpecialtyRanking.cshtml",
+              "RelativeDocumentMoniker": "WebApplication1\\Pages\\SpecialtyRanking.cshtml",
+              "ToolTip": "C:\\Users\\\u041C\u0410\u041A\u0421\\Desktop\\\u0421\u0430\u0439\u0442\\WebApplication1\\Pages\\SpecialtyRanking.cshtml",
+              "RelativeToolTip": "WebApplication1\\Pages\\SpecialtyRanking.cshtml",
+              "ViewState": "AgIAAAEBAAAAAAAAAADwvxoBAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-10T19:05:04.98Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Rating.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\\u041C\u0410\u041A\u0421\\Desktop\\\u0421\u0430\u0439\u0442\\WebApplication1\\Pages\\Rating.cshtml.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Pages\\Rating.cshtml.cs",
+              "ToolTip": "C:\\Users\\\u041C\u0410\u041A\u0421\\Desktop\\\u0421\u0430\u0439\u0442\\WebApplication1\\Pages\\Rating.cshtml.cs",
+              "RelativeToolTip": "WebApplication1\\Pages\\Rating.cshtml.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAADgvyoAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T19:03:20.896Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Rating.cshtml",
+              "DocumentMoniker": "C:\\Users\\\u041C\u0410\u041A\u0421\\Desktop\\\u0421\u0430\u0439\u0442\\WebApplication1\\Pages\\Rating.cshtml",
+              "RelativeDocumentMoniker": "WebApplication1\\Pages\\Rating.cshtml",
+              "ToolTip": "C:\\Users\\\u041C\u0410\u041A\u0421\\Desktop\\\u0421\u0430\u0439\u0442\\WebApplication1\\Pages\\Rating.cshtml",
+              "RelativeToolTip": "WebApplication1\\Pages\\Rating.cshtml",
+              "ViewState": "AgIAAEwAAAAAAAAAAADwv2UAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-10T19:02:56.687Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "StaffApplications.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\\u041C\u0410\u041A\u0421\\Desktop\\\u0421\u0430\u0439\u0442\\WebApplication1\\Pages\\StaffApplications.cshtml.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Pages\\StaffApplications.cshtml.cs",
+              "ToolTip": "C:\\Users\\\u041C\u0410\u041A\u0421\\Desktop\\\u0421\u0430\u0439\u0442\\WebApplication1\\Pages\\StaffApplications.cshtml.cs",
+              "RelativeToolTip": "WebApplication1\\Pages\\StaffApplications.cshtml.cs",
+              "ViewState": "AgIAAOAAAAAAAAAAAAAswPIAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T18:24:40.363Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MyRanking.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\\u041C\u0410\u041A\u0421\\Desktop\\\u0421\u0430\u0439\u0442\\WebApplication1\\Pages\\MyRanking.cshtml.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Pages\\MyRanking.cshtml.cs",
+              "ToolTip": "C:\\Users\\\u041C\u0410\u041A\u0421\\Desktop\\\u0421\u0430\u0439\u0442\\WebApplication1\\Pages\\MyRanking.cshtml.cs",
+              "RelativeToolTip": "WebApplication1\\Pages\\MyRanking.cshtml.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAxwB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T18:23:59.356Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MyRanking.cshtml",
+              "DocumentMoniker": "C:\\Users\\\u041C\u0410\u041A\u0421\\Desktop\\\u0421\u0430\u0439\u0442\\WebApplication1\\Pages\\MyRanking.cshtml",
+              "RelativeDocumentMoniker": "WebApplication1\\Pages\\MyRanking.cshtml",
+              "ToolTip": "C:\\Users\\\u041C\u0410\u041A\u0421\\Desktop\\\u0421\u0430\u0439\u0442\\WebApplication1\\Pages\\MyRanking.cshtml",
+              "RelativeToolTip": "WebApplication1\\Pages\\MyRanking.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADsAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-10T18:23:32.046Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Logout.cshtml",
+              "DocumentMoniker": "C:\\Users\\\u041C\u0410\u041A\u0421\\Desktop\\\u0421\u0430\u0439\u0442\\WebApplication1\\Pages\\Logout.cshtml",
+              "RelativeDocumentMoniker": "WebApplication1\\Pages\\Logout.cshtml",
+              "ToolTip": "C:\\Users\\\u041C\u0410\u041A\u0421\\Desktop\\\u0421\u0430\u0439\u0442\\WebApplication1\\Pages\\Logout.cshtml",
+              "RelativeToolTip": "WebApplication1\\Pages\\Logout.cshtml",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAcwCIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-10T18:22:20.088Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Logout.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\\u041C\u0410\u041A\u0421\\Desktop\\\u0421\u0430\u0439\u0442\\WebApplication1\\Pages\\Logout.cshtml.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Pages\\Logout.cshtml.cs",
+              "ToolTip": "C:\\Users\\\u041C\u0410\u041A\u0421\\Desktop\\\u0421\u0430\u0439\u0442\\WebApplication1\\Pages\\Logout.cshtml.cs",
+              "RelativeToolTip": "WebApplication1\\Pages\\Logout.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T18:22:53.373Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Login.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\\u041C\u0410\u041A\u0421\\Desktop\\\u0421\u0430\u0439\u0442\\WebApplication1\\Pages\\Login.cshtml.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Pages\\Login.cshtml.cs",
+              "ToolTip": "C:\\Users\\\u041C\u0410\u041A\u0421\\Desktop\\\u0421\u0430\u0439\u0442\\WebApplication1\\Pages\\Login.cshtml.cs",
+              "RelativeToolTip": "WebApplication1\\Pages\\Login.cshtml.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAowDsAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T18:21:59.018Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Index.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\\u041C\u0410\u041A\u0421\\Desktop\\\u0421\u0430\u0439\u0442\\WebApplication1\\Pages\\Index.cshtml.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Pages\\Index.cshtml.cs",
+              "ToolTip": "C:\\Users\\\u041C\u0410\u041A\u0421\\Desktop\\\u0421\u0430\u0439\u0442\\WebApplication1\\Pages\\Index.cshtml.cs",
+              "RelativeToolTip": "WebApplication1\\Pages\\Index.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T18:21:25.315Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AdminUsers.cshtml",
+              "DocumentMoniker": "C:\\Users\\\u041C\u0410\u041A\u0421\\Desktop\\\u0421\u0430\u0439\u0442\\WebApplication1\\Pages\\AdminUsers.cshtml",
+              "RelativeDocumentMoniker": "WebApplication1\\Pages\\AdminUsers.cshtml",
+              "ToolTip": "C:\\Users\\\u041C\u0410\u041A\u0421\\Desktop\\\u0421\u0430\u0439\u0442\\WebApplication1\\Pages\\AdminUsers.cshtml",
+              "RelativeToolTip": "WebApplication1\\Pages\\AdminUsers.cshtml",
+              "ViewState": "AgIAAHgAAAAAAAAAAAAowJsAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-10T18:17:42.868Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\\u041C\u0410\u041A\u0421\\Desktop\\\u0421\u0430\u0439\u0442\\WebApplication1\\Pages\\Index.cshtml",
+              "RelativeDocumentMoniker": "WebApplication1\\Pages\\Index.cshtml",
+              "ToolTip": "C:\\Users\\\u041C\u0410\u041A\u0421\\Desktop\\\u0421\u0430\u0439\u0442\\WebApplication1\\Pages\\Index.cshtml",
+              "RelativeToolTip": "WebApplication1\\Pages\\Index.cshtml",
+              "ViewState": "AgIAANMAAAAAAAAAAADwv+wAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-10T08:55:52.081Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Apply.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\\u041C\u0410\u041A\u0421\\Desktop\\\u0421\u0430\u0439\u0442\\WebApplication1\\Pages\\Apply.cshtml.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Pages\\Apply.cshtml.cs",
+              "ToolTip": "C:\\Users\\\u041C\u0410\u041A\u0421\\Desktop\\\u0421\u0430\u0439\u0442\\WebApplication1\\Pages\\Apply.cshtml.cs",
+              "RelativeToolTip": "WebApplication1\\Pages\\Apply.cshtml.cs",
+              "ViewState": "AgIAACQBAAAAAAAAAAAAADwBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T08:08:41.224Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

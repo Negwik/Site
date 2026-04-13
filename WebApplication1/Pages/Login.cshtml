@@ -1,0 +1,75 @@
+﻿@page
+@model AdmissionApp.Pages.LoginModel
+@{
+    ViewData["Title"] = "Вход";
+}
+<style>
+    /* Минималистичный стиль для формы входа */
+    .login-card {
+        max-width: 400px;
+        margin: 2rem auto;
+        border: none;
+        border-radius: 8px;
+        box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    }
+
+        .login-card .card-body {
+            padding: 2rem;
+        }
+
+    .btn-primary {
+        border-radius: 6px;
+        padding: 0.5rem 1.5rem;
+    }
+
+    .form-control {
+        border-radius: 6px;
+        padding: 0.75rem;
+    }
+
+        .form-control:focus {
+            border-color: #0d6efd;
+            box-shadow: 0 0 0 0.25rem rgba(13, 110, 253, 0.25);
+        }
+</style>
+
+<div class="container">
+    <div class="row justify-content-center mt-5">
+        <div class="col-md-4">
+            <div class="card shadow">
+                <div class="card-body">
+                    <h3 class="text-center mb-4">Вход в систему</h3>
+
+                    @if (!string.IsNullOrEmpty(Model.ErrorMessage))
+                    {
+                        <div class="alert alert-danger alert-dismissible fade show" role="alert">
+                            @Model.ErrorMessage
+                            <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+                        </div>
+                    }
+
+                    <form method="post">
+                        <div class="mb-3">
+                            <label for="username" class="form-label">Логин</label>
+                            <input type="text" class="form-control" id="username" name="username"
+                                   value="@Model.Username" required>
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="password" class="form-label">Пароль</label>
+                            <input type="password" class="form-control" id="password" name="password" required>
+                        </div>
+
+                        <div class="d-grid">
+                            <button type="submit" class="btn btn-primary btn-lg">Войти</button>
+                        </div>
+                    </form>
+
+                    <div class="text-center mt-3">
+                        <small>Нет аккаунта? <a href="/Registration">Зарегистрироваться</a></small>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

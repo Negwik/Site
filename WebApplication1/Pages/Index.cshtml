@@ -1,0 +1,237 @@
+﻿@page
+@model WebApplication1.Pages.IndexModel
+@{
+    ViewData["Title"] = "Главная — ProKollage";
+    var userRole = HttpContext.Session.GetString("UserRole");
+    var isLoggedIn = !string.IsNullOrEmpty(userRole);
+}
+
+<style>
+    .hero-section {
+        background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+        padding: 4rem 0;
+        border-bottom: 1px solid #dee2e6;
+    }
+
+    .card-icon {
+        font-size: 2.5rem;
+        margin-bottom: 1rem;
+        color: #0d6efd;
+    }
+
+    .btn-custom {
+        padding: 0.75rem 2rem;
+        font-weight: 600;
+        border-radius: 50px;
+    }
+
+    /* Стили для нижнего блока */
+    .roles-section {
+        background-color: #f8f9fa;
+        padding: 3rem 0;
+        border-top: 1px solid #dee2e6;
+    }
+
+    .role-card {
+        background: white;
+        border: none;
+        box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        transition: transform 0.2s;
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        padding: 1.5rem;
+        text-align: center;
+    }
+
+        .role-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .role-card .card-icon {
+            font-size: 3rem;
+            color: #0d6efd;
+            margin-bottom: 1rem;
+        }
+
+        .role-card h5 {
+            font-weight: 600;
+            margin-bottom: 1rem;
+        }
+
+        .role-card p {
+            font-size: 0.9rem;
+            line-height: 1.5;
+            color: #6c757d;
+        }
+
+        .role-card .btn {
+            padding: 0.75rem 1.5rem;
+            font-size: 0.9rem;
+            border-radius: 50px;
+            width: auto;
+            margin-top: 1rem;
+        }
+
+        .role-card .btn-outline-primary {
+            border-color: #0d6efd;
+            color: #0d6efd;
+        }
+
+            .role-card .btn-outline-primary:hover {
+                background-color: #0d6efd;
+                color: white;
+            }
+
+        .role-card .btn-outline-info {
+            border-color: #17a2b8;
+            color: #17a2b8;
+        }
+
+            .role-card .btn-outline-info:hover {
+                background-color: #17a2b8;
+                color: white;
+            }
+
+        .role-card .btn-outline-warning {
+            border-color: #ffc107;
+            color: #ffc107;
+        }
+
+            .role-card .btn-outline-warning:hover {
+                background-color: #ffc107;
+                color: #212529;
+            }
+</style>
+
+<div class="hero-section">
+    <div class="container">
+        <div class="row justify-content-center">
+            <div class="col-lg-8">
+                <h1 class="display-5 fw-bold text-center mb-4">
+                    Добро пожаловать в систему приёма<br />
+                    <span class="text-primary">Профессионального колледжа</span>
+                </h1>
+
+                <!-- Текст для гостей -->
+                @if (!isLoggedIn)
+                {
+                    <p class="lead text-center text-muted mb-5">
+                        Подайте заявление онлайн, отслеживайте свой рейтинг и получайте уведомления о зачислении.
+                    </p>
+                }
+
+                <!-- ДИНАМИЧЕСКИЕ КНОПКИ -->
+                <div class="d-flex justify-content-center gap-3 flex-wrap">
+                    @if (!isLoggedIn)
+                    {
+                        <!-- Гость -->
+                        <a asp-page="/Apply" class="btn btn-primary btn-custom px-4">
+                            <i class="bi bi-file-earmark-plus me-2"></i>Подать заявление
+                        </a>
+                        <a asp-page="/Login" class="btn btn-outline-primary btn-custom px-4">
+                            <i class="bi bi-box-arrow-in-right me-2"></i>Войти в личный кабинет
+                        </a>
+                    }
+                    else if (userRole == "Абитуриент")
+                    {
+                        <!-- Абитуриент -->
+                        <a asp-page="/MyRanking" class="btn btn-success btn-custom px-4">
+                            <i class="bi bi-graph-up me-2"></i>Проверить свой рейтинг
+                        </a>
+                        <a asp-page="/Logout" class="btn btn-outline-danger btn-custom px-4">
+                            <i class="bi bi-box-arrow-right me-2"></i>Выйти из аккаунта
+                        </a>
+                    }
+                    else if (userRole == "Сотрудник")
+                    {
+                        <!-- Сотрудник -->
+                        <a asp-page="/Rating" class="btn btn-info btn-custom px-4">
+                            <i class="bi bi-bar-chart-line me-2"></i>Рейтинг по специальностям
+                        </a>
+                        <a asp-page="/StaffApplications" class="btn btn-primary btn-custom px-4">
+                            <i class="bi bi-file-earmark-text me-2"></i>Просмотр заявок
+                        </a>
+                        <a asp-page="/Logout" class="btn btn-outline-danger btn-custom px-4">
+                            <i class="bi bi-box-arrow-right me-2"></i>Выйти из аккаунта
+                        </a>
+                    }
+                    else if (userRole == "Администратор")
+                    {
+                        <!-- Админ -->
+                        <a asp-page="/Rating" class="btn btn-info btn-custom px-4">
+                            <i class="bi bi-bar-chart-line me-2"></i>Рейтинг по специальностям
+                        </a>
+                        <a asp-page="/StaffApplications" class="btn btn-primary btn-custom px-4">
+                            <i class="bi bi-file-earmark-text me-2"></i>Просмотр заявок
+                        </a>
+                        <a asp-page="/AdminUsers" class="btn btn-warning btn-custom px-4">
+                            <i class="bi bi-people me-2"></i>Управление сотрудниками
+                        </a>
+                        <a asp-page="/Logout" class="btn btn-outline-danger btn-custom px-4">
+                            <i class="bi bi-box-arrow-right me-2"></i>Выйти из аккаунта
+                        </a>
+                    }
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- НИЖНИЙ БЛОК С КАРТОЧКАМИ -->
+<div class="roles-section">
+    <div class="container">
+        <div class="row text-center g-4">
+            <div class="col-md-4">
+                <div class="role-card">
+                    <div class="card-icon">
+                        <i class="bi bi-person-check"></i>
+                    </div>
+                    <h5>Для абитуриентов</h5>
+                    <p>Подайте заявление, загрузите документы и следите за своим местом в рейтинге онлайн.</p>
+                    @if (!isLoggedIn)
+                    {
+                        <a asp-page="/Apply" class="btn btn-outline-primary">Подать заявление</a>
+                    }
+                    else if (userRole == "Абитуриент")
+                    {
+                        <a asp-page="/MyRanking" class="btn btn-outline-primary">Мой рейтинг</a>
+                    }
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="role-card">
+                    <div class="card-icon">
+                        <i class="bi bi-clipboard-check"></i>
+                    </div>
+                    <h5>Для сотрудников</h5>
+                    <p>Просматривайте заявки, редактируйте данные и формируйте списки зачисленных.</p>
+                    @if (isLoggedIn && (userRole == "Сотрудник" || userRole == "Администратор"))
+                    {
+                        <a asp-page="/StaffApplications" class="btn btn-outline-info">Просмотр заявок</a>
+                    }
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="role-card">
+                    <div class="card-icon">
+                        <i class="bi bi-shield-lock"></i>
+                    </div>
+                    <h5>Для администратора</h5>
+                    <p>Управляйте аккаунтами сотрудников и настраивайте систему приёма.</p>
+                    @if (isLoggedIn && userRole == "Администратор")
+                    {
+                        <a asp-page="/AdminUsers" class="btn btn-outline-warning">Управление сотрудниками</a>
+                    }
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="bg-light py-4 mt-5">
+    <div class="container text-center text-muted">
+        <p class="mb-0">© 2025 Профессиональный колледж — Система электронного приёма</p>
+    </div>
+</div>
